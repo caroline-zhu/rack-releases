@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>rack</title>
+    <description>Updates for rack</description>
+    <language>en</language>
+    <item>
+      <title>0.1.0</title>
+      <pubDate>Wed, 11 Jun 2026 14:17:00 +0000</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/caroline-zhu/rack-releases/releases/download/v0.1.0/rack-0.1.0.dmg"
+        sparkle:edSignature="VUHtGBNB6w5DXNAlhemPkr3RniFtDRDWo4PntS6THcDsQMJpfsvMvOPluqmvdtvmQzTxHjtYXrxSSj11isOYDw=="
+        length="4364481"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
