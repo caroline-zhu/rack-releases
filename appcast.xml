@@ -5,6 +5,25 @@
     <description>Updates for rack</description>
     <language>en</language>
     <item>
+      <title>0.1.2</title>
+      <description><![CDATA[
+        <ul>
+          <li>Ask rack: rounded command bar with rotating example prompts; answers rise in a compact card with the question as a header, dismiss on click-away.</li>
+          <li>Ledger rows no longer show "Untitled" while reconstruction catches up.</li>
+          <li>Worked on shows only your top 3 projects.</li>
+        </ul>
+      ]]></description>
+      <pubDate>Wed, 11 Jun 2026 19:00:00 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure
+        url="https://github.com/caroline-zhu/rack-releases/releases/download/v0.1.2/rack-0.1.2.dmg"
+        sparkle:edSignature="6CDn9soCBUIe2g0bBvYpgNbcfyY8m9Ua378H5GuhRALNqTX9p4oKGPF85qgR0b4ekP29Ie8AcoDtREY3LSzPAA=="
+        length="4430706"
+        type="application/octet-stream" />
+    </item>
+    <item>
       <title>0.1.1</title>
       <pubDate>Wed, 11 Jun 2026 18:40:00 +0000</pubDate>
       <sparkle:version>2</sparkle:version>
